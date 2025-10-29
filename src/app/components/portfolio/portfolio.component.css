@@ -1,0 +1,70 @@
+.main {
+    margin-top: 6.5rem;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.line {
+    height: 4px;
+    width: 80px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+/* الطبقة اللي بتظهر على الصورة */
+/* overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: #1abc9c;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+   /* التأثير الأساسي */
+  opacity: 0;
+  transform: scale(0);
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+  cursor: pointer;
+  z-index: 10; /* مهم عشان تبقى فوق الصورة */
+  width: 94%;
+  height: 16rem;
+  margin-left: 28px;
+  margin-top: 16px;
+}
+
+.position-relative:hover .overlay {
+  opacity: 0.8;
+  transform: scale(1);
+}
+
+.overlay i {
+  font-weight: bold;
+  font-size: 150px;
+}
+
+/* الصورة المكبرة */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(75, 74, 74, 0.596);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  margin-top: 70px;
+}
+
+.zoomed-image {
+  width: 60%;
+  max-width: 600px;
+  border-radius: 12px;
+}

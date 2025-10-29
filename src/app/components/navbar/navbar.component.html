@@ -1,0 +1,28 @@
+<nav [ngClass]="{ 'scrolled': isScrolled }" class="navbar navbar-expand-lg fixed-top">
+  <div class="container text-primary">
+    <div class="d-flex justify-content-between">
+        <div>
+            <a class="navbar-brand fs-2 fw-bold" routerLink="home">Start Framework</a>
+        </div>
+    </div>
+   <div>
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 fs-6 fw-bold p-2">
+        <li class="nav-item me-3">
+          <a class="nav-link active text-white" style="width: fit-content;" routerLinkActive="active rounded-3" routerLink="about">About</a>
+        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link active text-white" style="width: fit-content;" routerLinkActive="active rounded-3" routerLink="portfolio">Portfolio</a>
+        </li>
+        <li class="nav-item me-3">
+          <a class="nav-link active text-white" style="width: fit-content;" routerLinkActive="active rounded-3" routerLink="contact">Contact Us</a>
+        </li>
+      </ul>
+   </div>
+
+    </div>
+  </div>
+</nav>
